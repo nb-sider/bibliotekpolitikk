@@ -1,6 +1,16 @@
 [
   {
     "kilde": "Stortinget",
+    "type": 1,
+    "dato": "2026-12-09",
+    "tittel": "Statsbudsjett 2027",
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200445",
+    "nokkelord": "bibliotek",
+    "utdrag": "Den norske kirke Kultur Sosiale tjenester Sivilrett Innvandrere Internasjonalt samarbeid Likestilling Samer Familie Barn Barnevern Forskning Funksjonshemmede Departementer Svangerskap Bibliotek og litteratur Kunst Kringkasting Merverdiavgift Priser og konkurranseforhold Forbrukersaker Trossamfunn Næringsutvikling Kulturvern Massemedier Språk Ungdommer Idrett Kommunenes økonomi Lotteri og spill Statseiendommer Menneskerettigheter Eu/eøs Utviklingssamarbeid Kommunikasjonsteknologi Statsbudsjettet Trygder Rusmidler Voksenopplæring Industri Psykisk helse Frivillighet",
+    "funnet_dato": "2026-12-07"
+  },
+  {
+    "kilde": "Stortinget",
     "type": 5,
     "dato": "2026-11-20",
     "tittel": "Hvordan vil regjeringen sikre langsiktig og forutsigbar finansiering av infrastrukturen rundt samisk litteratur og samiske læremidler, herunder samiske forlag som språk- og kulturinstitusjoner og vil regjeringen utrede en egen grunnfinansieringsordning for samiske forlag, på linje med finansiering som gis til Det Norske Samlaget som skal ivareta nynorsk språk og kultur, slik at samiske forlag kan ivareta sitt språk- og kulturpolitiske samfunnsoppdrag?",
@@ -38,16 +48,6 @@
     "nokkelord": "bibliotek, nasjonalbiblioteket",
     "utdrag": "Fra: Mirell Høyer-Berntsen. Til: kultur- og likestillingsministeren kultur- og likestillingsministeren. I regjeringens forslag til statsbudsjett for 2027 er det ikke satt av midler til den fremforhandlede avtalen mellom Nasjonalbiblioteket og Kopinor, om trening på bokinnhold i norske språkmodeller.\r\nHvilke konsekvenser mener Statsråden dette kan gi for den fremforhandlede a… […] I regjeringens forslag til statsbudsjett for 2027 er det ikke satt av midler til den fremforhandlede avtalen mellom Nasjonalbiblioteket og Kopinor, om trening på bokinnhold i norske språkmodeller.\r\nHvilke konsekvenser mener Statsråden dette kan gi for den fremforhandlede avt…",
     "funnet_dato": "2026-10-26"
-  },
-  {
-    "kilde": "Stortinget",
-    "type": 1,
-    "dato": "2026-10-12",
-    "tittel": "Statsbudsjett 2027",
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200445",
-    "nokkelord": "bibliotek",
-    "utdrag": "Den norske kirke Kultur Sosiale tjenester Sivilrett Innvandrere Internasjonalt samarbeid Likestilling Samer Familie Barn Barnevern Forskning Funksjonshemmede Departementer Svangerskap Bibliotek og litteratur Kunst Kringkasting Merverdiavgift Priser og konkurranseforhold Forbrukersaker Trossamfunn Næringsutvikling Kulturvern Massemedier Språk Ungdommer Idrett Kommunenes økonomi Lotteri og spill Statseiendommer Menneskerettigheter Eu/eøs Utviklingssamarbeid Kommunikasjonsteknologi Statsbudsjettet Trygder Rusmidler Voksenopplæring Industri Psykisk helse Frivillighet",
-    "funnet_dato": "2026-12-07"
   },
   {
     "kilde": "Stortinget",
